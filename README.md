@@ -4,12 +4,12 @@
 
 👨‍💻 ABOUT ME
 
-  🎓 B.E. Artificial Intelligence & Data Science Student
-  💻 Passionate about software development and programming
-  🧠 Interested in problem-solving and emerging technologies
-  🌱 Always exploring and learning new technologies
-  🚀 Focused on building practical projects and improving my skills
-  ⚡ TECH STACK
+🎓 B.E. Artificial Intelligence & Data Science Student.
+💻 Passionate about software development and programming.
+🧠 Interested in problem-solving and emerging technologies.
+🌱 Always exploring and learning new technologies.
+🚀 Focused on building practical projects and improving my skills.
+⚡ TECH STACK.
 
   💻 Programming Languages
 
